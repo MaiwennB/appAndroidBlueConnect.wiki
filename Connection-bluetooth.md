@@ -11,15 +11,15 @@ On le récupère, puis on test si il existe ou non.
 
 `if (bluetoothAdapter == null) {`
 
-     `// Gestion du cas ou le bluetooth n'est pas disponible`
+`         // Gestion du cas ou le bluetooth n'est pas disponible`
 
-     `}`
+`          }`
 
 `else {`
 
-      `// Gestion du cas ou le bluetooth est disponible`
+`          // Gestion du cas ou le bluetooth est disponible`
 
-     `}`
+`           }`
 
 
 ***
@@ -38,5 +38,15 @@ Si la valeur renvoyer est `false` on peut l'activer avec `bluetoothAdapter.enabl
 
 ***
 
+## Liste des appareils connu
 
 
+`bluetoothAdapter = BluetoothAdapter.getDefaultAdapter();`
+
+`devices = bluetoothAdapter.getBondedDevices();`
+
+`// device contiens une liste d'appareils déja apéré au téléphone`
+
+***
+
+ 
